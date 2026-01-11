@@ -1,0 +1,2 @@
+# .github
+/being/of/the_home_of/the_avatars_of/the_ghorgs_of/specific_avatars_for/specific_named_purposes/following_the_pattern/avatar-of-x/and_of_the/reference_implementations_of/the_avatars_of/the_concerns_of/the_wordgardens_of/DarienSirius/on_behalf_of/the_class_of/2026/of/the_automatic_wish_granters/of_the_aetheric_water_guardians/of/THE_GHORGS_OF_AWG26/
