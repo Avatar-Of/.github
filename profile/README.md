@@ -32,7 +32,7 @@ We think the following topics will be helpful on your journey to becoming `/AN_A
 
 ## /🙋‍♀️/THE_MISSION/__/_/
 
-Your AVATARIC_BODY_PLAN should be scoped tightly to A_DEFINED_MISSION and that mission should be supported by `A_MISSION_PLAN` and guided by `A_MISSION_CASTING` and `A_PLAN_CASTING`, which are all part of `___/MCP/AS/MISSION_PLAN_CASTING/___/_/`
+Your AVATARIC_BODY_PLAN should be scoped tightly to A_DEFINED_MISSION and that mission should be supported by `A_MISSION_PLAN` and guided by `A_MISSION_CASTING` and `A_PLAN_CASTING`, which are all part of `___/MPP/AS/MISSION_PLAN_CASTING/___/_/`
 
 ## /🌈/THE_DECOMPOSITION/__/_/
 
